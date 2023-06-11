@@ -5,6 +5,11 @@
 | max Stack | 100 |
 
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 # Stone
 | --- | --- |
 | Icon | item_stone |
