@@ -1,22 +1,19 @@
 # Wood
+| a | r | 
 | --- | --- |
 | Icon | item_wood |
 | Gath. | Trees |
 | max Stack | 100 |
 
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
 # Stone
+| a | r | 
 | --- | --- |
 | Icon | item_stone |
 | Gath. | Stones |
 | max Stack | 100 |
 
 # Coal
+| a | r | 
 | --- | --- |
 | Icon | item_coal |
 | Gath. | Burning wood |
